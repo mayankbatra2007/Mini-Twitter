@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>view Post</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Twitter</h1>
+    <h2>Post Details</h2>
+
+    <div class="post">
+        <h3>@<%= post.username %></h3>
+        <p><%= post.content %></p>
+        <small>Post ID: <%= post.id %></small>
+    </div>
+    
+    <a href="/posts" class="new-post-btn">Back to Posts</a>
+</body>
+</html>

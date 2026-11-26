@@ -1,0 +1,290 @@
+/* =========================
+   RESET & BASE
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Inter, Arial, Helvetica, sans-serif;
+    background: #f5f8fc;
+    color: #1e293b;
+    min-height: 100vh;
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+body > h1 {
+    max-width: 900px;
+    margin: 0 auto 35px;
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    color: #1d9bf0;
+}
+
+/* =========================
+   POSTS HEADING
+========================= */
+
+h2 {
+    max-width: 900px;
+    margin: 0 auto 20px;
+    font-size: 26px;
+    color: #0f172a;
+}
+
+/* =========================
+   CREATE POST BUTTON
+========================= */
+
+.new-post-btn {
+    display: block;
+    max-width: 900px;
+    width: fit-content;
+    margin: 0 auto 25px;
+    background: #1d9bf0;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.new-post-btn:hover {
+    background: #1685d1;
+    transform: translateY(-1px);
+}
+
+/* =========================
+   POST CARD
+========================= */
+
+.post {
+    max-width: 900px;
+    margin: 0 auto 24px;
+    padding: 25px 30px;
+    background: #ffffff;
+    border: 1px solid #e5edf5;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.post:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.07);
+}
+
+.post h3 {
+    font-size: 18px;
+    color: #1d9bf0;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.post p {
+    font-size: 17px;
+    color: #334155;
+    margin-bottom: 22px;
+    overflow-wrap: anywhere;
+}
+
+/* =========================
+   POST ACTIONS
+========================= */
+
+.post-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 17px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* View */
+
+.btn-view {
+    background: #1d9bf0;
+    color: white;
+}
+
+.btn-view:hover {
+    background: #1685d1;
+}
+
+/* Edit */
+
+.btn-edit {
+    background: #f0f7ff;
+    color: #1478c8;
+}
+
+.btn-edit:hover {
+    background: #dceeff;
+}
+
+/* Delete */
+
+.btn-delete {
+    background: #fff1f2;
+    color: #e11d48;
+}
+
+.btn-delete:hover {
+    background: #ffe0e5;
+}
+
+/* IMPORTANT:
+   Keep delete form compact */
+
+.delete-form {
+    display: inline-flex;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* =========================
+   GENERAL FORMS
+========================= */
+
+.page-form {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 30px;
+    background: white;
+    border: 1px solid #e5edf5;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
+}
+
+label {
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 18px 0 8px;
+    color: #334155;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 16px;
+    border: 1px solid #dbe4ee;
+    border-radius: 12px;
+    outline: none;
+    background: #f9fbfd;
+    font-family: inherit;
+    transition: 0.2s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #1d9bf0;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(29, 155, 240, 0.1);
+}
+
+textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.page-form button[type="submit"] {
+    margin-top: 22px;
+    background: #1d9bf0;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+}
+
+.page-form button[type="submit"]:hover {
+    background: #1685d1;
+}
+
+/* =========================
+   BACK LINK
+========================= */
+
+.back-link {
+    display: block;
+    max-width: 900px;
+    margin: 25px auto;
+    color: #1d9bf0;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   SINGLE POST
+========================= */
+
+.single-post {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 30px;
+    background: white;
+    border: 1px solid #e5edf5;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    body > h1 {
+        font-size: 32px;
+    }
+
+    .post {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .post-actions {
+        gap: 8px;
+    }
+
+    .btn {
+        padding: 9px 13px;
+    }
+
+    .page-form {
+        padding: 22px;
+    }
+}

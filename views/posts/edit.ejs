@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Edit Post</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <h1>Edit Your Post</h1>
+
+    <form action="/posts/<%= post.id %>?_method=PATCH" method="POST" class="page-form">
+      <label>Username</label>
+      <input
+        type="text"
+        name="username"
+        value="<%= post.username %>"
+        required
+      />
+
+      <label>Your Post</label>
+      <textarea name="content" required><%= post.content %></textarea>
+
+      <button type="submit">Update Post</button>
+    </form>
+
+    <a href="/posts">Back to Posts</a>
+  </body>
+</html>
