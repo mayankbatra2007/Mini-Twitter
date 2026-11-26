@@ -26,7 +26,9 @@ let posts = [
         content: "Today I learned how routes work in Express."
     }
 ];
-
+app.get("/", (req, res) => {
+    res.redirect("/posts");
+});
 // Index Route - All Posts
 app.get("/posts", (req, res) => {
     res.render("posts/index.ejs", { posts });
